@@ -1,0 +1,152 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #0b0c10;
+  color: #fff;
+  line-height: 1.6;
+  text-align: center;
+  padding: 20px;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #6dbceb;
+  font-family:'Courier New', Courier, monospace
+}
+
+.card {
+  background: #1f2833;
+  color: #fff;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.7);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #66fcf1;
+}
+
+#Imagen {
+  margin: 20px 0;
+}
+
+#Imagen img,
+#Imagen iframe {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+#explicacion {
+  text-align: justify;
+  margin: 15px 0;
+}
+
+#fecha {
+  font-size: 0.9rem;
+  color: #c5c6c7;
+}
+
+#barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 30px;
+  background-color: #1f2833; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  position: sticky; 
+  top: 0;
+  z-index: 1000;
+}
+
+#barraImg {
+  width: 150px;
+  height: auto;
+}
+
+.navbar-nav {
+  display: flex;
+  gap: 20px; 
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#barraFont {
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+
+#barraFont a {
+  text-decoration: none;
+  color: #66fcf1; 
+  transition: color 0.3s, transform 0.2s;
+}
+
+#fechaInput {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  margin-right: 10px;
+  font-size: 1rem;
+}
+
+#buscarBtn {
+  padding: 8px 15px;
+  border-radius: 8px;
+  border: none;
+  background-color: #66fcf1;
+  color: #0b0c10;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+#buscarBtn:hover {
+  background-color: #45a29e;
+  transform: scale(1.05);
+}
+
+.card h2 {
+  margin: 20px 0 15px 0;
+  color: #66fcf1;
+}
+
+#Imagen {
+  margin: 20px 0;
+}
+
+#Imagen img,
+#Imagen iframe {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+#explicacion {
+  text-align: justify;
+  margin: 15px 0;
+}
+
+#fecha {
+  font-size: 0.9rem;
+  color: #c5c6c7;
+}
