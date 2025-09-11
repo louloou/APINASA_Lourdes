@@ -6,7 +6,7 @@
 }
 
 body {
-  background-color: #0b0c10;
+  background-color: #65727a;
   color: #fff;
   line-height: 1.6;
   text-align: center;
@@ -18,14 +18,14 @@ header {
 }
 
 h1 {
-  font-size: 2rem;
-  color: #6dbceb;
+  font-size: 3rem;
+  color:#444444;
   font-family:'Courier New', Courier, monospace
 }
 
 .card {
-  background: #1f2833;
-  color: #fff;
+  background: #8f9a9c;
+  color: #444444;
   max-width: 800px;
   margin: 20px auto;
   padding: 20px;
@@ -41,7 +41,7 @@ h1 {
 
 .card h2 {
   margin-bottom: 15px;
-  color: #66fcf1;
+  color: #444444;
 }
 
 #Imagen {
@@ -61,7 +61,7 @@ h1 {
 
 #fecha {
   font-size: 0.9rem;
-  color: #c5c6c7;
+  color: #444444;
 }
 
 #barra {
@@ -69,7 +69,7 @@ h1 {
   align-items: center;
   justify-content: space-between;
   padding: 10px 30px;
-  background-color: #1f2833; 
+  background-color:#65727a; 
   box-shadow: 0 4px 8px rgba(0,0,0,0.3);
   position: sticky; 
   top: 0;
@@ -98,8 +98,9 @@ h1 {
 
 #barraFont a {
   text-decoration: none;
-  color: #66fcf1; 
+  color: #444444; 
   transition: color 0.3s, transform 0.2s;
+
 }
 
 #fechaInput {
@@ -114,7 +115,7 @@ h1 {
   padding: 8px 15px;
   border-radius: 8px;
   border: none;
-  background-color: #66fcf1;
+  background-color: #444444;
   color: #0b0c10;
   font-weight: bold;
   cursor: pointer;
@@ -122,13 +123,13 @@ h1 {
 }
 
 #buscarBtn:hover {
-  background-color: #45a29e;
+  background-color: #444444;
   transform: scale(1.05);
 }
 
 .card h2 {
   margin: 20px 0 15px 0;
-  color: #66fcf1;
+  color: #444444;
 }
 
 #Imagen {
@@ -148,5 +149,5 @@ h1 {
 
 #fecha {
   font-size: 0.9rem;
-  color: #c5c6c7;
+  color: #444444;
 }
