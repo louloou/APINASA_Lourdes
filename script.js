@@ -17,3 +17,16 @@ contenedor.innerHTML = `
 <img src="${datos.url}" alt="${datos.title}" width= "500">
 <p>${datos.explanation}</p> `
 
+const openBtn = document.getElementById("openModal");
+const closeBtn = document.getElementById("closeModal");
+const modal = document.getElementById("modal");
+
+openBtn.addEventListener("click", () => {
+  modal.classList.add("open");
+});
+
+closeBtn.addEventListener("click", () => {
+  modal.classList.remove("open");
+});
+
+// https://www.youtube.com/watch?v=r_PL0K2fGkY
